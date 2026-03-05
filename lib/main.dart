@@ -67,7 +67,7 @@ class _JoKenPokemonScreenState extends State<JoKenPokemonScreen> {
             PokemonHeader(),
             Expanded(
               child: BattleArena(
-                result: "Venceu",
+                result: result,
                 playerPokemon: playerChoice,
                 enemyPokemon: computerChoice,
               ),
